@@ -5,7 +5,7 @@
     "type": "module",
     "scripts": {
         "dev": "vite",
-        "build": "vite build",
+        "build": "vite build && copy dist/index.html dist/404.html",
         "preview": "vite preview",
         "start": "npm run build && npm run dev"
     },
@@ -13,6 +13,7 @@
         "@originjs/vite-plugin-federation": "^1.4.1",
         "dexie": "^4.4.2",
         "plotly.js": "^3.5.0",
+        "pptxgenjs": "^4.0.1",
         "react": "^18.3.1",
         "react-dom": "^18.3.1",
         "react-plotly.js": "^2.6.0",

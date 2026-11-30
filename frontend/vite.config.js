@@ -16,6 +16,7 @@ export default defineConfig({
       shared: ["react", "react-dom"],
     }),
   ],
+  base: "/diplom/",
   server: {
     port: 5173,
     proxy: {
